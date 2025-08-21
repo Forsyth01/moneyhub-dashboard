@@ -9,9 +9,9 @@ export default function App() {
   return (
     <div
       className="relative flex h-screen
-                    bg-gray-100 dark:bg-[#0A0A0A]
-                    text-gray-900 dark:text-gray-100
-                    transition-colors duration-700 ease-in-out"
+             bg-gray-100 dark:bg-[#0A0A0A]
+             text-gray-900 dark:text-gray-100
+             transition-colors duration-400 ease-in-out"
     >
       {/* Grain Overlay */}
       <div
