@@ -13,7 +13,7 @@ export default function CustomersPage() {
   const [openMenu, setOpenMenu] = useState(null);
   const [selectedCustomer, setSelectedCustomer] = useState(null);
   const [editCustomer, setEditCustomer] = useState(null);
-  const [searchTerm, setSearchTerm] = useState("");
+  const [searchTerm, setSearchTerm] = useState(""); 
   const [showAddForm, setShowAddForm] = useState(false);
 
   // Delete customer
